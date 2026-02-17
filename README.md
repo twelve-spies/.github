@@ -1,1 +1,3 @@
-# .github
+# *Twelve Spies | A Powerful Bible Story of Faith vs Fear*
+## *What happens when fear becomes louder than faith? In this powerful Bible story, twelve leaders are sent to explore the Promised Land—but only two choose to trust God. The story of the Twelve Spies reveals how fear can delay destiny and how faith can open doors that seem impossible to cross. Through simple storytelling and clear narration, this video brings the story of Moses, Joshua, and Caleb to life, showing how one decision changed the future of an entire generation. Whether you’re familiar with the Bible or hearing this story for the first time, its message is timeless and deeply relatable.* [More details…](https://spiritualkhazaana.com/web-stories/twelve-spies-a-powerful-bible-story/)
+## #BibleStories #FaithOverFear #TheTwelveSpies #JoshuaAndCaleb #Inspiration #ChristianAnimation #OvercomingObstacles
